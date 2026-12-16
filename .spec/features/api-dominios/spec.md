@@ -3,7 +3,7 @@
 # Spec: Api dominios
 
 > feature: api-dominios
-> status: pronta
+> status: auditada
 
 ## Contexto
 

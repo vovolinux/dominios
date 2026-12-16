@@ -124,10 +124,12 @@ usados. O código segue boas práticas atuais e usa recursos recentes da linguag
 | Declaração de import de módulo (JEP 511, final no Java 25) | `import module java.base;` onde várias classes do JDK são usadas | Menos imports sem esconder dependências de terceiros |
 | Comentários de documentação em Markdown (JEP 467, Java 23) | Documentação de tipos e métodos públicos (`///`) | Javadoc legível no código-fonte |
 | Stream Gatherers (JEP 485, Java 24) | Testes de ordenação (`Gatherers.windowSliding(2)`) | Confere cada par vizinho sem índices manuais |
-| Variáveis sem nome `_` (JEP 456, Java 22) | Lambdas e padrões em que o valor é ignorado | Deixa explícito o que não é usado |
 | `SequencedCollection` (Java 21) | `getFirst()` e `getLast()` nos testes | Primeiro e último item sem índice |
 | Threads virtuais (Java 21) | `spring.threads.virtual.enabled=true` | Requisições atendidas por threads virtuais |
 | `Stream.toList()` | Catálogos | Lista imutável, ordenada uma vez na construção |
+
+Variáveis sem nome (`_`, JEP 456) ficaram de fora: nenhum trecho do código ignora um valor, e forçar o uso pioraria a
+leitura.
 
 Demais práticas: injeção por construtor, classes `final` quando não há extensão, controllers sem estado, nenhum
 `null` devolvido e testes com `MockMvcTester` (API fluente do Spring com AssertJ).
