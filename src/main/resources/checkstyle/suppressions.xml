@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+    "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+    "https://checkstyle.sourceforge.io/dtds/suppressions_1_2.dtd">
+
+<suppressions>
+    <suppress checks="AvoidStarImport" files=".*"/>
+    <suppress checks="MagicNumber" files=".*"/>
+    <suppress checks="HiddenField" files=".*"/>
+</suppressions>
