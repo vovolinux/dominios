@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "engine": ".claude/skills/onp-spec-driven/scripts/onp-spec.mjs",
+  "config": {
+    "maxParalelas": 3,
+    "model": null,
+    "esforco": "medium",
+    "permissionMode": "acceptEdits",
+    "allowedTools": null,
+    "sandbox": "workspace-write",
+    "quotaCommand": null,
+    "modelsCommand": null,
+    "notifications": {
+      "enabled": false,
+      "command": null
+    },
+    "quota": {
+      "thresholdPercent": 5,
+      "pollIntervalMs": 60000
+    }
+  },
+  "testCommand": "node --test",
+  "runId": "dominios-api-dominios-mxqp0v1o-16e518f3",
+  "feature": "api-dominios",
+  "agent": "claude",
+  "modo": "sequencial",
+  "paralelizar": null,
+  "modeloForcado": null,
+  "esforcoForcado": null,
+  "geradoEm": "2026-12-16 22:19",
+  "createdAt": "2026-12-16T22:19:38.413Z",
+  "branchTrabalho": "spec/api-dominios",
+  "baseDir": ".spec/features/api-dominios",
+  "artifactDir": ".spec/features/api-dominios/execucoes/dominios-api-dominios-mxqp0v1o-16e518f3",
+  "specDir": ".spec",
+  "repoName": "dominios",
+  "logsDir": "../onp-worktrees/dominios-api-dominios-logs",
+  "ondas": [],
+  "faixas": [],
+  "sequenciais": [
+    {
+      "id": "T-001",
+      "titulo": "Criar o projeto Spring Boot e ligar o verify do onp-spec",
+      "modelo": null,
+      "esforco": "medium",
+      "arquivos": [
+        "pom.xml",
+        "mvnw",
+        "mvnw.cmd",
+        ".mvn/wrapper/maven-wrapper.properties",
+        ".gitignore",
+        "src/main/java/br/com/vovolinux/dominios/DominiosApplication.java",
+        "src/main/resources/application.properties",
+        "src/main/resources/checkstyle/checkstyle.xml",
+        "src/main/resources/checkstyle/suppressions.xml",
+        "src/main/resources/pmd/ruleset.xml",
+        "src/test/java/br/com/vovolinux/dominios/DominiosApplicationTest.java",
+        "scripts/surefire-tap.mjs",
+        "onpspec.config.json"
+      ],
+      "refs": [
+        "US-001",
+        "US-002"
+      ],
+      "prompt": "Você executa UMA tarefa da feature \"api-dominios\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/api-dominios/spec.md, .spec/features/api-dominios/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-001 — \"Criar o projeto Spring Boot e ligar o verify do onp-spec\"\n  critérios/refs: US-001, US-002\n  arquivos permitidos (e seus testes): pom.xml, mvnw, mvnw.cmd, .mvn/wrapper/maven-wrapper.properties, .gitignore, src/main/java/br/com/vovolinux/dominios/DominiosApplication.java, src/main/resources/application.properties, src/main/resources/checkstyle/checkstyle.xml, src/main/resources/checkstyle/suppressions.xml, src/main/resources/pmd/ruleset.xml, src/test/java/br/com/vovolinux/dominios/DominiosApplicationTest.java, scripts/surefire-tap.mjs, onpspec.config.json\n  mensagem de commit: \"T-001 api-dominios: Criar o projeto Spring Boot e ligar o verify do onp-spec\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node --test` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+    },
+    {
+      "id": "T-002",
+      "titulo": "Endpoint de cores",
+      "modelo": null,
+      "esforco": "medium",
+      "arquivos": [
+        "src/main/java/br/com/vovolinux/dominios/cor/Cor.java",
+        "src/main/java/br/com/vovolinux/dominios/cor/CatalogoCores.java",
+        "src/main/java/br/com/vovolinux/dominios/cor/CorController.java",
+        "src/test/java/br/com/vovolinux/dominios/cor/CorControllerTest.java"
+      ],
+      "refs": [
+        "US-001",
+        "AC-001",
+        "AC-002",
+        "AC-003"
+      ],
+      "prompt": "Você executa UMA tarefa da feature \"api-dominios\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/api-dominios/spec.md, .spec/features/api-dominios/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-002 — \"Endpoint de cores\"\n  critérios/refs: AC-001 (A lista traz todas as cores cadastradas), AC-002 (As cores vêm em ordem alfabética), AC-003 (Cada cor mantém sempre o mesmo id)\n  arquivos permitidos (e seus testes): src/main/java/br/com/vovolinux/dominios/cor/Cor.java, src/main/java/br/com/vovolinux/dominios/cor/CatalogoCores.java, src/main/java/br/com/vovolinux/dominios/cor/CorController.java, src/test/java/br/com/vovolinux/dominios/cor/CorControllerTest.java\n  mensagem de commit: \"T-002 api-dominios: Endpoint de cores\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node --test` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+    },
+    {
+      "id": "T-003",
+      "titulo": "Endpoint de UFs",
+      "modelo": null,
+      "esforco": "medium",
+      "arquivos": [
+        "src/main/java/br/com/vovolinux/dominios/uf/Uf.java",
+        "src/main/java/br/com/vovolinux/dominios/uf/CatalogoUfs.java",
+        "src/main/java/br/com/vovolinux/dominios/uf/UfController.java",
+        "src/test/java/br/com/vovolinux/dominios/uf/UfControllerTest.java"
+      ],
+      "refs": [
+        "US-002",
+        "AC-004",
+        "AC-005",
+        "AC-006"
+      ],
+      "prompt": "Você executa UMA tarefa da feature \"api-dominios\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/api-dominios/spec.md, .spec/features/api-dominios/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-003 — \"Endpoint de UFs\"\n  critérios/refs: AC-004 (A lista traz as 27 UFs com os dados do IBGE), AC-005 (As UFs vêm em ordem alfabética de sigla), AC-006 (Cada UF mantém sempre o mesmo id)\n  arquivos permitidos (e seus testes): src/main/java/br/com/vovolinux/dominios/uf/Uf.java, src/main/java/br/com/vovolinux/dominios/uf/CatalogoUfs.java, src/main/java/br/com/vovolinux/dominios/uf/UfController.java, src/test/java/br/com/vovolinux/dominios/uf/UfControllerTest.java\n  mensagem de commit: \"T-003 api-dominios: Endpoint de UFs\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node --test` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+    },
+    {
+      "id": "T-004",
+      "titulo": "Documentar o uso e a execução no IntelliJ",
+      "modelo": null,
+      "esforco": "medium",
+      "arquivos": [
+        "README.md",
+        ".run/DominiosApplication.run.xml"
+      ],
+      "refs": [
+        "US-001",
+        "US-002"
+      ],
+      "prompt": "Você executa UMA tarefa da feature \"api-dominios\" (fluxo onp-spec, spec-anchored).\nLeia primeiro: .spec/features/api-dominios/spec.md, .spec/features/api-dominios/tasks.md e .spec/constituicao.md.\n\nSua tarefa (somente ela):\nT-004 — \"Documentar o uso e a execução no IntelliJ\"\n  critérios/refs: US-001, US-002\n  arquivos permitidos (e seus testes): README.md, .run/DominiosApplication.run.xml\n  mensagem de commit: \"T-004 api-dominios: Documentar o uso e a execução no IntelliJ\"\n\nRegras inegociáveis:\n- Todo critério de aceite referenciado vira teste com @spec:AC-xxx no título.\n- NUNCA enfraqueça, pule (skip/todo) ou apague um teste para passar — teste pulado não é prova e o audit acusa.\n- Rode os testes localmente com `node --test` até passarem.\n- NÃO edite tasks.md, NÃO rode onp-spec verify/audit e NÃO toque em outras tarefas — o orquestrador cuida disso.\n- Specs, PRDs, ADRs, TDDs e documentos existentes são somente leitura. Nunca reformate, migre ou sobrescreva esses arquivos; mudanças de requisito exigem uma proposta separada e resposta do cliente.\n- Leia PRD, ADR, design.md e research.md quando existirem; pare e solicite decisão nativa se houver conflito de domínio/requisito/decisão. Nunca decida conflitos em headless.\n- Ao retomar após limite, inspecione git diff/log e continue o trabalho parcial sem repetir operações já concluídas.\n- Ao final de CADA tarefa: `git add` só no que você tocou e um commit próprio."
+    }
+  ],
+  "concluidas": [],
+  "avisos": [],
+  "sourceFingerprint": "5fc48e4a1a36303ce9db81774de1ba8d0d30c94c6227a775161f757415445e5f"
+}
