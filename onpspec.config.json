@@ -1,14 +1,10 @@
 {
-  "testCommand": "node --test",
+  "testCommand": "node scripts/surefire-tap.mjs",
   "reporter": "tap",
   "testGlobs": [
-    "test/**",
-    "tests/**",
-    "src/**/*.test.*",
-    "src/**/*.spec.*",
-    "__tests__/**"
+    "src/test/java/**"
   ],
   "srcGlobs": [
-    "src/**"
+    "src/main/java/**"
   ]
 }

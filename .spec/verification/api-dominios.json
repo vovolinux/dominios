@@ -1,0 +1,42 @@
+{
+  "feature": "api-dominios",
+  "timestamp": "2026-12-16T22:31:41.378Z",
+  "gitRev": "8f05db0",
+  "command": "node scripts/surefire-tap.mjs",
+  "reporter": "tap",
+  "exitCode": 0,
+  "testsParsed": 28,
+  "results": {
+    "AC-001": {
+      "status": "pass",
+      "testName": "@spec:AC-001 a lista traz as 11 cores cadastradas, com id e nome",
+      "method": "tap"
+    },
+    "AC-002": {
+      "status": "pass",
+      "testName": "@spec:AC-002 as cores vêm em ordem alfabética, de Amarelo a Vermelho",
+      "method": "tap"
+    },
+    "AC-003": {
+      "status": "pass",
+      "testName": "@spec:AC-003 cada cor mantém o id publicado no TDD",
+      "method": "tap"
+    },
+    "AC-004": {
+      "status": "pass",
+      "testName": "@spec:AC-004 a lista traz as 27 UFs com id, código IBGE, sigla e nome do IBGE",
+      "method": "tap"
+    },
+    "AC-005": {
+      "status": "pass",
+      "testName": "@spec:AC-005 as UFs vêm em ordem alfabética de sigla, de AC a TO",
+      "method": "tap"
+    },
+    "AC-006": {
+      "status": "pass",
+      "testName": "@spec:AC-006 cada UF mantém o id publicado no TDD",
+      "method": "tap"
+    }
+  },
+  "principles": {}
+}

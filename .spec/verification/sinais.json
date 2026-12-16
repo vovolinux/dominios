@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "sinais": {
+    "DOCUMENTO_RASCUNHO::api-dominios::.spec/features/api-dominios/governance.json": {
+      "codigo": "DOCUMENTO_RASCUNHO",
+      "feature": "api-dominios",
+      "ref": ".spec/features/api-dominios/governance.json",
+      "ocorrencias": 4,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T21:54:58.762Z",
+      "gitRev": "826bb08"
+    },
+    "DOCUMENTO_NAO_PREENCHIDO::api-dominios::.spec/features/api-dominios/governance.json": {
+      "codigo": "DOCUMENTO_NAO_PREENCHIDO",
+      "feature": "api-dominios",
+      "ref": ".spec/features/api-dominios/governance.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T21:54:58.762Z",
+      "gitRev": "826bb08"
+    },
+    "REVISAO_IMPACTO_PENDENTE::api-dominios::.spec/features/api-dominios/governance.json": {
+      "codigo": "REVISAO_IMPACTO_PENDENTE",
+      "feature": "api-dominios",
+      "ref": ".spec/features/api-dominios/governance.json",
+      "ocorrencias": 4,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:32:13.576Z",
+      "gitRev": "8f05db0"
+    },
+    "ARQUIVO_INEXISTENTE::api-dominios::T-001": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "api-dominios",
+      "ref": "T-001",
+      "ocorrencias": 60,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.735Z",
+      "gitRev": "2ab46bd"
+    },
+    "ARQUIVO_INEXISTENTE::api-dominios::T-002": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "api-dominios",
+      "ref": "T-002",
+      "ocorrencias": 24,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.735Z",
+      "gitRev": "2ab46bd"
+    },
+    "ARQUIVO_INEXISTENTE::api-dominios::T-003": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "api-dominios",
+      "ref": "T-003",
+      "ocorrencias": 24,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.735Z",
+      "gitRev": "2ab46bd"
+    },
+    "AC_SEM_TESTE::api-dominios::AC-001": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "api-dominios",
+      "ref": "AC-001",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "AC_SEM_TESTE::api-dominios::AC-002": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "api-dominios",
+      "ref": "AC-002",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "AC_SEM_TESTE::api-dominios::AC-003": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "api-dominios",
+      "ref": "AC-003",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "AC_SEM_TESTE::api-dominios::AC-004": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "api-dominios",
+      "ref": "AC-004",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "AC_SEM_TESTE::api-dominios::AC-005": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "api-dominios",
+      "ref": "AC-005",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "AC_SEM_TESTE::api-dominios::AC-006": {
+      "codigo": "AC_SEM_TESTE",
+      "feature": "api-dominios",
+      "ref": "AC-006",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "GLOB_SEM_ARQUIVOS::—::P-002": {
+      "codigo": "GLOB_SEM_ARQUIVOS",
+      "feature": "—",
+      "ref": "P-002",
+      "ocorrencias": 7,
+      "primeiraVez": "2026-12-16T21:54:58.762Z",
+      "ultimaVez": "2026-12-16T22:31:47.530Z",
+      "gitRev": "8f05db0"
+    },
+    "ARQUIVO_INEXISTENTE::api-dominios::T-004": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "api-dominios",
+      "ref": "T-004",
+      "ocorrencias": 4,
+      "primeiraVez": "2026-12-16T22:19:38.567Z",
+      "ultimaVez": "2026-12-16T22:19:38.736Z",
+      "gitRev": "2ab46bd"
+    },
+    "PRINCIPIO_VIOLADO::—::P-002": {
+      "codigo": "PRINCIPIO_VIOLADO",
+      "feature": "—",
+      "ref": "P-002",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-16T22:32:09.903Z",
+      "ultimaVez": "2026-12-16T22:32:09.903Z",
+      "gitRev": "8f05db0"
+    }
+  }
+}
